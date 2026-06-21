@@ -54,7 +54,7 @@ llama-index-embeddings-ollama = "*"
 
 [tool.poetry.group.dev.dependencies]
 ruff = "0.5.6"
-mypy = "1.11.1"
+mypy = "1.19.1"
 pre-commit = "3.8.0"
 build = "*"
 
